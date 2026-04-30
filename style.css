@@ -1,0 +1,166 @@
+/* --- Variables: Change these to change the "Mood" --- */
+:root {
+    --primary-navy: #2c3e50;    /* Authority & Tradition */
+    --accent-gold: #d4af37;     /* Warmth & Divinity */
+    --action-blue: #3498db;     /* Modern Hope */
+    --soft-white: #fdfdfd;
+    --text-gray: #444;
+    --light-gray: #f4f7f6;
+}
+
+/* --- Global Reset --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Georgia', serif; /* Classic, trustworthy feel */
+    line-height: 1.8;
+    color: var(--text-gray);
+    background-color: var(--soft-white);
+}
+
+h1, h2, h3 {
+    color: var(--primary-navy);
+    margin-bottom: 1rem;
+}
+
+/* --- Hero Header --- */
+header {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                url('https://images.unsplash.com/photo-1438232992991-995b7058bbb3?auto=format&fit=crop&w=1600&q=80');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: white;
+    font-size: clamp(2rem, 5vw, 3.5rem); /* Responsive text size */
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 0.5rem;
+}
+
+header p {
+    font-size: 1.2rem;
+    font-style: italic;
+    opacity: 0.9;
+}
+
+/* --- Navigation --- */
+nav {
+    background: white;
+    padding: 1rem 0;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    z-index: 1000;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: var(--primary-navy);
+    font-family: sans-serif;
+    font-weight: 700;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--action-blue);
+}
+
+/* --- Main Content Layout --- */
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+section {
+    margin-bottom: 80px;
+}
+
+blockquote {
+    font-size: 1.4rem;
+    border-left: 4px solid var(--accent-gold);
+    padding: 20px 40px;
+    margin: 30px 0;
+    background: var(--light-gray);
+    font-style: italic;
+    color: #555;
+}
+
+/* --- Service Times Table --- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-family: sans-serif;
+}
+
+th {
+    background: var(--primary-navy);
+    color: white;
+    text-align: left;
+    padding: 15px;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+tr:hover {
+    background-color: #fcfcfc;
+}
+
+/* --- Call to Action Button --- */
+.btn {
+    display: inline-block;
+    background: var(--action-blue);
+    color: white;
+    padding: 14px 28px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-family: sans-serif;
+    font-weight: bold;
+    transition: transform 0.2s, background 0.3s;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background: var(--primary-navy);
+    transform: translateY(-2px);
+}
+
+/* --- Footer --- */
+footer {
+    background: var(--primary-navy);
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+    font-family: sans-serif;
+    font-size: 0.9rem;
+}
+
+footer p {
+    margin: 5px 0;
+    opacity: 0.8;
+}
+
+/* --- Mobile Responsiveness --- */
+@media (max-width: 600px) {
+    header { padding: 60px 20px; }
+    nav a { display: block; margin: 10px 0; }
+    table, thead, tbody, th, td, tr { display: block; } /* Stack table on mobile */
+    th { text-align: center; }
+}
